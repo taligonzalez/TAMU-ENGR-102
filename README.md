@@ -1,5 +1,4 @@
-# TAMU-ENGR-102
-# TAMU ENGR 102 Engineering Lab I - Computation
+# TAMU-ENGR-102 Engineering Lab I - Computation
 
 
 ## Description
