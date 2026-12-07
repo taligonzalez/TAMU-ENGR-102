@@ -7,7 +7,7 @@
 #        Mirella Rodriguez
 #        Maria Montemayor
 # Section: 416-516, 417-517 
-# Assignment: Unit Conversions lab 3B- Team
+# Assignment: Unit Conversions Lab 3B- Team
 # Date: 6 9 2023
 #
 #
