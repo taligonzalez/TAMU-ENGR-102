@@ -7,7 +7,7 @@
 #        Natalie Gonzalez
 #        Maria Montemayor
 # Section: 416-516, 417-517
-# Assignment: Lab 4.13- Team
+# Assignment: Boolean Expressions Lab 4A- Team
 # Date: 13 09 2023
 #
 #

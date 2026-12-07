@@ -61,3 +61,5 @@ p = 7 * m
 print(f'p = 7 * m = 0.7 {p==0.7}')
 q = n + p
 print(f'q = n + p = 1 {q==1}')
+
+
