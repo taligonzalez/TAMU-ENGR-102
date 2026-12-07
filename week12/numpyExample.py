@@ -10,9 +10,8 @@
 # Assignment: Lab 12.12- Team
 # Date: 15 10 2023
 #
-
 #
-# YOUR CODE HERE
+#
 #
 
 # As a team, we have gone through all required sections of the
