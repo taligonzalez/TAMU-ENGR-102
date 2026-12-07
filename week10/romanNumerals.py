@@ -2,10 +2,10 @@
 #   "Aggies do not lie, cheat, or steal, or tolerate those who do."
 #   "I have not given or received any unauthorized aid on this assignment."
 #
-# Name:         Natalie Gonzalez
-# Section:      416-417,516-517
-# Assignment:   Roman Numerals Lab 10.14
-# Date:         27 10 2023
+# Name: Natalie Gonzalez
+# Section: 416-417,516-517
+# Assignment: Roman Numerals Lab 10.14
+# Date: 27 10 2023
 
 def is_empty(s):
     return len(s) == 0
